@@ -1,0 +1,16 @@
+#main{
+    display: inline-block;
+}
+
+.image{
+    height: 50px;
+    width: 40px;
+    margin: 50px 30px 30px 70px;
+    display: inline-block;
+}
+
+#catering{
+    height: 50px;
+    width: 40px;
+    color: pink;
+}
